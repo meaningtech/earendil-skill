@@ -17,7 +17,7 @@ This repository contains:
 ## Install in Claude Code
 
 ```text
-/plugin marketplace add zonzolab/earendil-skill
+/plugin marketplace add meaningtech/earendil-skill
 /plugin install earendil@earendil
 ```
 
