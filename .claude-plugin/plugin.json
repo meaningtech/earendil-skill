@@ -3,9 +3,9 @@
   "displayName": "Eärendil studio",
   "version": "1.0.0",
   "description": "Turn scripts into finished narration in Eärendil studio: generate voices, listen with word-level transcripts, cut, join, move and fade on the timeline, export WAV.",
-  "author": { "name": "Zonzolab", "url": "https://earendil.studio" },
-  "homepage": "https://github.com/zonzolab/earendil-skill",
-  "repository": "https://github.com/zonzolab/earendil-skill",
+  "author": { "name": "meaningtech", "url": "https://earendil.studio" },
+  "homepage": "https://github.com/meaningtech/earendil-skill",
+  "repository": "https://github.com/meaningtech/earendil-skill",
   "license": "MIT",
   "keywords": ["audio", "voice", "tts", "audio-guide", "podcast", "mcp"],
   "userConfig": {

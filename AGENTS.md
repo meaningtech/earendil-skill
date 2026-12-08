@@ -1,6 +1,6 @@
 # earendil-skill
 
-Public repository (`zonzolab/earendil-skill`, MIT) with the agent skill and Claude Code plugin for Eärendil studio's MCP server. The server itself lives in the private `zonzolab/earendil-studio` repository (`server/mcp.ts`, `server/agent.ts`).
+Public repository (`meaningtech/earendil-skill`, MIT) with the agent skill and Claude Code plugin for Eärendil studio's MCP server. The server itself lives in the private `meaningtech/earendil-studio` repository (`server/mcp.ts`, `server/agent.ts`).
 
 ## Layout
 

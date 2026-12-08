@@ -2,7 +2,7 @@
   "name": "earendil",
   "description": "Eärendil studio for agents: a skill and MCP server setup to produce and edit narrated audio.",
   "owner": {
-    "name": "Zonzolab",
+    "name": "meaningtech",
     "url": "https://earendil.studio"
   },
   "plugins": [
